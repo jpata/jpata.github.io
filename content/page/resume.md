@@ -80,7 +80,7 @@ High-Energy Physics and Computation Group 	Tallinn, Estonia
 ## Scientific publications and reports
 
 1. Seeba, N.-N. et al, *“ParticleTransformer is all you need for reconstructing hadronic tau leptons”*, [arXiv:2606.18460](https://arxiv.org/abs/2606.18460) **(2026)**  
-2. Mokhtar, F. et al, *“Machine-learned particle flow as a foundation model for collider physics”*, **PRX Intelligence (accepted September 17, 2026)**, [10.1103/v5n3-d3tn](https://doi.org/10.1103/v5n3-d3tn); [arXiv:2606.14373](https://arxiv.org/abs/2606.14373)
+2. Mokhtar, F. et al, *“Machine-learned particle flow as a foundation model for collider physics”*, **PRX Intell. 1, 023012 (2026)**, [10.1103/v5n3-d3tn](https://doi.org/10.1103/v5n3-d3tn); [arXiv:2606.14373](https://arxiv.org/abs/2606.14373)
 3. CMS Collaboration, *“Full event interpretation with machine-learning-based particle-flow reconstruction in the CMS detector”*, **Eur. Phys. J. C 86, 1025 (2026)**, [10.1140/epjc/s10052-026-15754-5](https://doi.org/10.1140/epjc/s10052-026-15754-5)
 4. Tani, L. et al, *“Reconstructing hadronically decaying tau leptons with a jet foundation model”,* **SciPost Phys. Core 8, 046 (2025)**, [10.21468/SciPostPhysCore.8.3.046](https://doi.org/10.21468/SciPostPhysCore.8.3.046)
 5. Mokhtar, F. et al, *“Fine-tuning machine-learned particle-flow reconstruction for new detector geometries in future colliders”*, **PRD (2025)**, [10.1103/PhysRevD.111.092015](https://doi.org/10.1103/PhysRevD.111.092015)   

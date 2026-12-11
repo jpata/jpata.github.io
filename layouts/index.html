@@ -1,43 +1,33 @@
 {{ define "main" }}
-<div class="landing-page landing-minimal">
-  <section class="minimal-hero" aria-labelledby="hero-title">
-    <div class="minimal-hero-copy">
-      <p class="minimal-role">Senior Research Scientist at <a href="https://www.kbfi.ee/en/">KBFI</a>, Estonia<br>Associate Scientist at <a href="https://openlab.web.cern.ch/">CERN openlab</a></p>
-      <h1 id="hero-title">Machine learning for scientific discovery.</h1>
-      <p class="minimal-intro">
-        I develop scalable machine-learning systems for complex scientific data, spanning particle physics, astrophysics, and scientific instruments.
-      </p>
-      <div class="minimal-actions" aria-label="Primary actions">
-        <a class="minimal-primary-action" href="/page/research/">Research</a>
-        <a href="mailto:joosep.pata@gmail.com">Email</a>
+<article class="post container page-home">
+  <header class="post-header-section">
+    <h1>{{ .Site.Title }}</h1>
+    <p class="page-description">Senior Research Scientist at <a href="https://www.kbfi.ee/en/">KBFI</a>, Estonia · Associate Scientist at <a href="https://openlab.web.cern.ch/">CERN openlab</a></p>
+  </header>
+
+  <div class="post-content">
+    <div class="home-intro">
+      <div>
+        <p>I develop machine-learning systems for complex scientific data, spanning particle physics, astrophysics, and scientific instruments.</p>
+        <p><a href="/page/research/">Research</a> · <a href="mailto:joosep.pata@gmail.com">Email</a></p>
       </div>
+      <figure class="home-portrait">
+        <img src="{{ .Site.Params.AvatarURL }}" alt="{{ .Site.Params.AvatarAltText }}" width="1063" height="1063">
+      </figure>
     </div>
 
-    <figure class="minimal-portrait">
-      <img src="{{ .Site.Params.AvatarURL }}" alt="{{ .Site.Params.AvatarAltText }}" width="1063" height="1063">
-    </figure>
-  </section>
-
-  <section class="minimal-section" aria-labelledby="selected-title">
-    <header class="minimal-section-header">
-      <h2 id="selected-title">Selected work</h2>
-      <a class="minimal-section-link" href="/page/research/">All research <span aria-hidden="true">→</span></a>
-    </header>
-
-    <ul class="minimal-work-list">
+    <h2>Selected work</h2>
+    <ul class="home-work-list">
       <li>
-        <a class="minimal-work-row" href="/page/research/#full-event-interpretation-with-machine-learning-based-particle-flow-reconstruction-in-the-cms-detector">
-          <span>Full-event interpretation with machine-learned particle flow</span>
-          <time datetime="2026">2026</time>
-        </a>
+        <a href="/page/research/#full-event-interpretation-with-machine-learning-based-particle-flow-reconstruction-in-the-cms-detector">Full-event interpretation with machine-learned particle flow</a>
+        <time datetime="2026">2026</time>
       </li>
       <li>
-        <a class="minimal-work-row" href="/page/research/#machine-learned-particle-flow-as-a-foundation-model-for-collider-physics">
-          <span>Particle flow as a foundation model for collider physics</span>
-          <time datetime="2026">2026</time>
-        </a>
+        <a href="/page/research/#machine-learned-particle-flow-as-a-foundation-model-for-collider-physics">Particle flow as a foundation model for collider physics</a>
+        <time datetime="2026">2026</time>
       </li>
     </ul>
-  </section>
-</div>
+    <p><a href="/page/research/">All research</a></p>
+  </div>
+</article>
 {{ end }}

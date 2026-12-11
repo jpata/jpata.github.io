@@ -1,2 +1,2 @@
-{{ $status := .Get 0 | default "published" }}
-<span class="paper-badge badge-{{ $status }}">{{ $status }}</span>
+{{- $status := .Get 0 | default "published" -}}
+{{- $status | humanize -}}
