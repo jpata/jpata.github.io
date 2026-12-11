@@ -8,7 +8,7 @@ Senior Research Scientist at KBFI and Associate Scientist at CERN openlab, with 
 
 ## Professional experience
 
-**Associate Scientist, [CERN openlab](https://openlab.web.cern.ch/)** — **Present**
+**Associate Scientist, [CERN openlab](https://openlab.web.cern.ch/)** — **10/2026 – Present**
 
 **Senior Research Scientist, AI/ML	KBFI**	**07/2020 – Present**\
 High-Energy Physics and Computation Group	Tallinn, Estonia
